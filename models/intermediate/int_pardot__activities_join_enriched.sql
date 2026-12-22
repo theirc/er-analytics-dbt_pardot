@@ -30,10 +30,23 @@ select
     list_email_test_variant,
     list_email_type,
 
+    /* market and RAI office, parsed from the list email name */
+    list_email_market_abbreviation,
+    is_rai_email,
+    list_email_rai_office_code,
+    list_email_rai_office_name,
+
     /* flags and keys */
     is_list_email_url_builder_format,
     list_email_name_internal_id,
     list_email_natural_key,
+
+    
+    /* market and RAI office. RAI shares the MMUS RAI business unit, so use these rather than the D12 market */
+    list_email_market_abbreviation,
+    is_rai_email,
+    list_email_rai_office_code,
+    list_email_rai_office_name,
 
 
     
