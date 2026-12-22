@@ -40,15 +40,6 @@ select
     is_list_email_url_builder_format,
     list_email_name_internal_id,
     list_email_natural_key,
-
-    
-    /* market and RAI office. RAI shares the MMUS RAI business unit, so use these rather than the D12 market */
-    list_email_market_abbreviation,
-    is_rai_email,
-    list_email_rai_office_code,
-    list_email_rai_office_name,
-
-
     
     campaigns.campaign_name as activity_campaign_name 
 
